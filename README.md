@@ -1,19 +1,6 @@
 <!-- MODERN ANIMATED HEADER WITH NAME -->
-https://github.com/user-attachments/assets/bef6e880-45ff-44da-b518-7e50c599ce4b
-<!-- ANIMATED TYPING SUB-BANNER -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Dani+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Engineer;Computer+Vision+%26+AI+System+Builder;Crafting+Scalable+Production+Software" alt="Animated Typing" />
-  </a>
-</div>
+<img width="400" height="225" alt="futuristik_animateion_e114b001" src="https://github.com/user-attachments/assets/9ee7410e-721f-4dbd-8352-260aa0059308" />
 
-
-<!-- ANIMATED TYPING SUB-BANNER -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Dani+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Engineer;Computer+Vision+%26+AI+System+Builder;Crafting+Scalable+Production+Software" alt="Animated Typing" />
-  </a>
-</div>
 
 <!-- ANIMATED DIVIDER LINE -->
 <div align="center">
