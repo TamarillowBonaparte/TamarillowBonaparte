@@ -1,6 +1,6 @@
 <!-- MODERN ANIMATED HEADER WITH NAME -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Moh.%20Dani%20Kurniawan%20Sugiarto&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%26%20Applied%20AI&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
+https://github.com/user-attachments/assets/bef6e880-45ff-44da-b518-7e50c599ce4b"
 </div>
 
 <!-- ANIMATED TYPING SUB-BANNER -->
