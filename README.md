@@ -1,6 +1,7 @@
 <!-- MODERN ANIMATED HEADER WITH NAME -->
-<img width="400" height="225" alt="futuristik_animateion_e114b001" src="https://github.com/user-attachments/assets/9ee7410e-721f-4dbd-8352-260aa0059308" />
-
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9ee7410e-721f-4dbd-8352-260aa0059308" width="100%" alt="futuristik_animateion_e114b001" />
+</div>
 
 <!-- ANIMATED DIVIDER LINE -->
 <div align="center">
