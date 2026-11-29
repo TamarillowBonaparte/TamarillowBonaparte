@@ -35,7 +35,6 @@
       <h3>⚡ Developer Snapshot</h3>
       <ul>
         <li>🏷️ <b>Name:</b> Moh. Dani Kurniawan S.</li>
-        <li>📍 <b>Location:</b> Jember, Indonesia</li>
         <li>💻 <b>Core Stack:</b> Go, TS/JS, Python, PHP, Dart</li>
         <li>🛠️ <b>Interests:</b> Embedded Hardware & OpenWrt</li>
       </ul>
