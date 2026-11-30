@@ -186,14 +186,11 @@ Passionate <b>Software Developer</b> building modern web/mobile ecosystems and a
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 <h3>🤝 Let's Connect & Build Something Great</h3>
 <p>
-<a href="https://linkedin.com/in/USERNAME-ANDA" target="_blank">
+<a href="https://linkedin.com/in/moh-dani-kurniawan-sugiarto" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0a1526?style=for-the-badge&logo=linkedin&logoColor=93c5fd" alt="LinkedIn" />
 </a>
-<a href="https://PORTFOLIO-ANDA.vercel.app" target="_blank">
+<a href="https://PORTFOLIO-ANDA.vercel.app](https://myportofoliodany.vercel.app/)" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-0a1526?style=for-the-badge&logo=vercel&logoColor=60a5fa" alt="Portfolio" />
-</a>
-<a href="mailto:emailanda@gmail.com">
-<img src="https://img.shields.io/badge/Email_Me-0a1526?style=for-the-badge&logo=gmail&logoColor=3b82f6" alt="Email" />
 </a>
 </p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1526,50:1e3a8a,100:93c5fd&height=120&section=footer" width="100%" alt="Footer Wave" />
