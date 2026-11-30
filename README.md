@@ -159,10 +159,6 @@ Passionate <b>Software Developer</b> building modern web/mobile ecosystems and a
 <!-- GITHUB ANALYTICS — LIGHT BLUE DASHBOARD -->
 <h3>📈 GitHub Analytics</h3>
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tamarillowbonaparte&show_icons=true&bg_color=0a1526&title_color=93c5fd&text_color=c9d1d9&icon_color=60a5fa&border_color=3b82f6&ring_color=93c5fd&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=tamarillowbonaparte&background=0a1526&border=3b82f6&stroke=3b82f6&ring=93c5fd&fire=60a5fa&currStreakNum=93c5fd&sideNums=93c5fd&currStreakLabel=60a5fa&sideLabels=60a5fa&dates=94a3b8" alt="Streak Stats" />
-</div>
-<div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tamarillowbonaparte&theme=nord_dark" width="100%" alt="Contribution Graph" />
 </div>
 <div align="center">
