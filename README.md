@@ -7,7 +7,6 @@ Palet: #93C5FD (biru muda) · #60A5FA · #3B82F6 · bg #0A1526
 <!-- HEADER BANNER — LIGHT BLUE WAVE -->
 <div align="center">
   <img width="100%" alt="Header Banner" src="<img width="640" height="360" alt="Animated" src="https://github.com/user-attachments/assets/89a9d7fc-a697-4fa1-9b72-f1595c23c4c7" />
-" />
 </div>
 
 <!-- ANIMATED TYPING — LIGHT BLUE -->
