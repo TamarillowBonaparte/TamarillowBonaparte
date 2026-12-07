@@ -6,7 +6,8 @@ Palet: #93C5FD (biru muda) · #60A5FA · #3B82F6 · bg #0A1526
 
 <!-- HEADER BANNER — LIGHT BLUE WAVE -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1526,40:1e3a8a,80:3b82f6,100:93c5fd&height=210&section=header&text=DANI%20KURNIAWAN&fontSize=46&fontColor=eff6ff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Systems%20Engineer&descAlignY=60&descSize=18&descColor=bfdbfe" width="100%" alt="Header Banner" />
+<img src="<img width="640" height="360" alt="Gemini_Generated_Gif_m6i5ssm6i5ssm6i5" src="https://github.com/user-attachments/assets/bebe664e-835e-4ce7-912b-d7cde2b5daca" />
+" alt="Header Banner" />
 </div>
 
 <!-- ANIMATED TYPING — LIGHT BLUE -->
@@ -161,18 +162,6 @@ Passionate <b>Software Developer</b> building modern web/mobile ecosystems and a
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tamarillowbonaparte&theme=nord_dark" width="100%" alt="Contribution Graph" />
 </div>
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamarillowbonaparte&layout=compact&bg_color=0a1526&title_color=93c5fd&text_color=c9d1d9&border_color=3b82f6" height="165" alt="Top Languages" />
-</div>
-
-<br/>
-
-<!-- TROPHY SHELF -->
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=tamarillowbonaparte&theme=darkhub&no-frame=true&margin-w=12&column=7&title=Stars,Followers,Commits,Repositories,MultipleLang,PullRequest,Issues" alt="Trophies" />
-</div>
-
-<br/>
 
 <!-- CONTRIBUTION SNAKE — aktifkan via GitHub Action (Platane/snk) -->
 <!--
