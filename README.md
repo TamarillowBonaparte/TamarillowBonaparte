@@ -7,7 +7,6 @@ Palet: #93C5FD (biru muda) · #60A5FA · #3B82F6 · bg #0A1526
 <!-- HEADER BANNER — LIGHT BLUE WAVE -->
 <div align="center">
 <img src="<img width="640" height="360" alt="Gemini_Generated_Gif_m6i5ssm6i5ssm6i5" src="https://github.com/user-attachments/assets/bebe664e-835e-4ce7-912b-d7cde2b5daca" />
-" alt="Header Banner" />
 </div>
 
 <!-- ANIMATED TYPING — LIGHT BLUE -->
