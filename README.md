@@ -6,7 +6,7 @@ Palet: #93C5FD (biru muda) · #60A5FA · #3B82F6 · bg #0A1526
 
 <!-- HEADER BANNER — LIGHT BLUE WAVE -->
 <div align="center">
-  <img width="100%" alt="Header Banner" src="<img width="640" height="360" alt="Animated" src="https://github.com/user-attachments/assets/89a9d7fc-a697-4fa1-9b72-f1595c23c4c7" />
+  <img width="100%" alt="Header Banner" src="https://github.com/user-attachments/assets/89a9d7fc-a697-4fa1-9b72-f1595c23c4c7" />
 </div>
 
 <!-- ANIMATED TYPING — LIGHT BLUE -->
@@ -177,7 +177,7 @@ Passionate <b>Software Developer</b> building modern web/mobile ecosystems and a
 <a href="https://linkedin.com/in/moh-dani-kurniawan-sugiarto" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0a1526?style=for-the-badge&logo=linkedin&logoColor=93c5fd" alt="LinkedIn" />
 </a>
-<a href="https://PORTFOLIO-ANDA.vercel.app](https://myportofoliodany.vercel.app/)" target="_blank">
+<a href="https://myportofoliodany.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-0a1526?style=for-the-badge&logo=vercel&logoColor=60a5fa" alt="Portfolio" />
 </a>
 </p>
